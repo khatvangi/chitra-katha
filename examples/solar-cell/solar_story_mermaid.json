@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Organic Solar Cell Challenges",
+    "description": "Key challenges in OSC development and NFA opportunities",
+    "mermaid": "mindmap\n  OSC Challenges\n    Balance VOC/JSC/fill factor\n    Intermolecular interactions\n    Film morphology optimization\n    NFA Opportunity\n      Y-series NFAs (>20% efficiency)\n      Halogenation strategies\n        F/Cl end groups (effective)\n        Br underperformance"
+  },
+  {
+    "title": "Research Hypothesis",
+    "description": "Comparing end-group vs central-core halogenation",
+    "mermaid": "flowchart TD\n    A((\"Start\"))\n    B[\"Traditional Approach\"]\n    C[\"New Approach\"]\n    D[\"F/Cl Substitution\"]\n    E[/\"Limited Sites\"/]\n    F[\"Qx Platform\"]\n    G[\"Functionalization\"]\n    H{\"F>Cl>Br Rule?\"}\n    I((\"Yes\"))\n    J((\"No\"))\n    A --> B\n    A --> C\n    B --> D\n    B --> E\n    C --> F\n    C --> G\n    D --> H\n    G --> H\n    H --> I\n    H --> J"
+  },
+  {
+    "title": "Molecular Design: Three Halogenated NFAs",
+    "description": "Comparison of Qx-PhF, Qx-PhCl, and Qx-PhBr with halogen properties",
+    "mermaid": "flowchart TD\n    Start((\"Shared Structure\"))\n    Qx-PhF[\"Qx-PhF\"]\n    Qx-PhCl[\"Qx-PhCl\"]\n    Qx-PhBr[\"Qx-PhBr\"]\n    End((\"End\"))\n    Start -->|\"Fluorine (64 pm, most electronegative)\"| Qx-PhF\n    Start -->|\"Chlorine (97 pm, medium electronegativity)\"| Qx-PhCl\n    Start -->|\"Bromine (112 pm, least electronegative)\"| Qx-PhBr\n    Qx-PhF -->|\"Same conjugated backbone\"| End\n    Qx-PhCl -->|\"Same conjugated backbone\"| End\n    Qx-PhBr -->|\"Same conjugated backbone\"| End"
+  },
+  {
+    "title": "Research Methodology",
+    "description": "Computation-guided design to device testing",
+    "mermaid": "flowchart TD\n    A[\"DFT Computation\"]\n    B[\"Synthesis\"]\n    C[\"Optical/Electronic Characterization\"]\n    D[\"Device Fabrication\"]\n    E[\"Morphology Analysis\"]\n    A -->|\"Optimize geometry \u2192 ESP/dipole\"| B\n    B -->|\"Synthesis \u2192 Characterization\"| C\n    C -->|\"UV-vis/CV \u2192 Device\"| D\n    D -->|\"J-V/EQE \u2192 Morphology\"| E"
+  },
+  {
+    "title": "Surprising Result: Bromine Wins",
+    "description": "Inverse halogenation trend for central-core modification",
+    "mermaid": "flowchart TD\n    Start((\"Start\"))\n    Traditional[\"Traditional Expectation\"]\n    F[\"F Substitution\"]\n    Cl[\"Cl Substitution\"]\n    Br[\"Br Substitution\"]\n    Actual[\"Actual Results\"]\n    Qx-PhBr[/\"Qx-PhBr\"/]\n    Qx-PhF[/\"Qx-PhF\"/]\n    Qx-PhCl[/\"Qx-PhCl\"/]\n    Metrics[\"Metrics Comparison\"]\n    Start --> Traditional\n    Traditional --> F\n    Traditional --> Cl\n    Traditional --> Br\n    Actual --> Qx-PhBr\n    Actual --> Qx-PhF\n    Actual --> Qx-PhCl\n    Qx-PhBr --> Metrics\n    Qx-PhF --> Metrics\n    Qx-PhCl --> Metrics"
+  },
+  {
+    "title": "Why Bromine Wins",
+    "description": "Mechanisms behind Qx-PhBr superior performance",
+    "mermaid": "mindmap\n  Qx-PhBr Advantages\n    Electrostatic Interactions\n      Larger ESP difference with PM6 donor\n      Stronger donor-acceptor interaction\n    Film Morphology\n      Pronounced nanofibril structure (~27 nm diameter)\n      Better phase separation\n      Higher crystallinity (CCL = 106 \u00c5)\n    Charge Transport\n      Higher hole mobility (6.51 \u00d7 10\u207b\u2074 cm\u00b2/Vs)\n      Higher electron mobility (4.10 \u00d7 10\u207b\u2074 cm\u00b2/Vs)\n      Better balanced \u03bce/\u03bch = 0.63\n    Reduced Recombination\n      Longer carrier lifetime (6.52 \u03bcs vs 1.3-1.8 \u03bcs)\n      Faster charge extraction (0.20 \u03bcs)\n      Lower trap-assisted recombination (n = 1.18)\n    Exciton Dynamics\n      Higher dissociation efficiency (98.1%)\n      Higher collection efficiency (88.3%)"
+  },
+  {
+    "title": "Path to 20% Efficiency",
+    "description": "Progression from binary to ternary solar cells",
+    "mermaid": "timeline\n    title Path to 20% Efficiency\n    Binary F : 14.77% PCE\n    Binary Cl : 13.59% PCE\n    Binary Br : 17.58% PCE\n    Ternary Baseline : 19.03% PCE\n    Ternary Final : 20.14% PCE (Final achievement!)"
+  },
+  {
+    "title": "Key Scientific Insight",
+    "description": "Central vs end-group halogenation rules and implications",
+    "mermaid": "flowchart TD\n    Start((\"Start\"))\n    TraditionalRule[\"Traditional Rule (End Groups)\"]\n    NewRule[\"New Rule (Central Core)\"]\n    Implication1[/\"New Design Strategy\"/]\n    Implication2[/\"Bromine Viable\"/]\n    Implication3[/\"Optimization Space\"/]\n    Implication4[/\"Guides Future Engineering\"/]\n    Start -->|\"End Group Halogenation\"| TraditionalRule\n    Start -->|\"Central Core Halogenation\"| NewRule\n    NewRule -->|\"Enables\"| Implication1\n    NewRule -->|\"Enables\"| Implication2\n    NewRule -->|\"Opens\"| Implication3\n    NewRule -->|\"Guides\"| Implication4"
+  }
+]

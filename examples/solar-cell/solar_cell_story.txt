@@ -1,0 +1,29 @@
+# Visual Story: Bromine Breaks the Rules in Solar Cells
+
+## Scene 1: The Challenge (Background)
+Organic solar cells need better electron acceptors. The Y-series NFAs have pushed efficiency past 20%, but optimizing them requires careful molecular engineering. Traditional wisdom: fluorine and chlorine halogenation works best; bromine underperforms.
+
+## Scene 2: The Research Question
+Previous work focused on end-group halogenation. But what about the CENTRAL core? The quinoxaline (Qx) platform allows functionalization at the core that Y-series can't do. Question: Does the "F > Cl > Br" rule still apply for central-core halogenation?
+
+## Scene 3: Molecular Design
+Three molecules synthesized: Qx-PhF (fluorine), Qx-PhCl (chlorine), Qx-PhBr (bromine). Same backbone, same end groups (fluorinated), only the central phenyl halogen differs. Halogen atomic radii: F (64 pm) < Cl (97 pm) < Br (112 pm).
+
+## Scene 4: Computational Predictions
+DFT at B3LYP/6-31G(d,p) showed: identical molecular geometry (dihedral ~39.7°), but electrostatic potential becomes more positive F→Cl→Br, and dipole moments change from 0.26D (F) to 0.91D (Cl) to 0.61D (Br) with inverted orientation for Cl/Br.
+
+## Scene 5: The Surprising Result
+PM6:Qx-PhBr achieved 17.58% PCE vs only 14.77% (F) and 13.59% (Cl). All three metrics improved simultaneously: VOC (0.91 vs 0.88-0.89 V), JSC (25.59 vs 21-22 mA/cm²), FF (75.53% vs 71-74%). This is the INVERSE of end-group halogenation trends!
+
+## Scene 6: Why Bromine Wins
+1. Better electrostatic interactions with PM6 donor
+2. Favorable nanofibril morphology (~27 nm vs ~22 nm fibers)
+3. Higher and more balanced charge mobility (μe/μh = 0.63 vs 0.28-0.43)
+4. Longer carrier lifetime (6.52 μs vs 1.3-1.8 μs)
+5. Better exciton dissociation efficiency (98.1% vs 97.4-97.9%)
+
+## Scene 7: Ternary Success
+Adding Qx-PhBr as third component to PM6:BTP-eC9 boosted efficiency from 19.03% to 20.14% - demonstrating practical value of brominated NFAs.
+
+## Scene 8: Key Takeaway
+Central-core halogenation follows OPPOSITE rules vs end-group halogenation. Bromine can outperform F/Cl when strategically placed. This opens new molecular design space for future high-performance NFAs.

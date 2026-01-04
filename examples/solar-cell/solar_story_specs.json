@@ -1,0 +1,537 @@
+[
+  {
+    "diagram_type": "mindmap",
+    "title": "Organic Solar Cell Challenges",
+    "description": "Key challenges in OSC development and NFA opportunities",
+    "root": {
+      "label": "OSC Challenges",
+      "children": [
+        {
+          "label": "Balance VOC/JSC/fill factor",
+          "children": []
+        },
+        {
+          "label": "Intermolecular interactions",
+          "children": []
+        },
+        {
+          "label": "Film morphology optimization",
+          "children": []
+        },
+        {
+          "label": "NFA Opportunity",
+          "children": [
+            {
+              "label": "Y-series NFAs (>20% efficiency)",
+              "children": []
+            },
+            {
+              "label": "Halogenation strategies",
+              "children": [
+                {
+                  "label": "F/Cl end groups (effective)",
+                  "children": []
+                },
+                {
+                  "label": "Br underperformance",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "diagram_type": "flowchart",
+    "title": "Research Hypothesis",
+    "description": "Comparing end-group vs central-core halogenation",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "Start",
+        "kind": "start"
+      },
+      {
+        "id": "B",
+        "label": "Traditional Approach",
+        "kind": "process"
+      },
+      {
+        "id": "C",
+        "label": "New Approach",
+        "kind": "process"
+      },
+      {
+        "id": "D",
+        "label": "F/Cl Substitution",
+        "kind": "process"
+      },
+      {
+        "id": "E",
+        "label": "Limited Sites",
+        "kind": "data"
+      },
+      {
+        "id": "F",
+        "label": "Qx Platform",
+        "kind": "process"
+      },
+      {
+        "id": "G",
+        "label": "Functionalization",
+        "kind": "process"
+      },
+      {
+        "id": "H",
+        "label": "F>Cl>Br Rule?",
+        "kind": "decision"
+      },
+      {
+        "id": "I",
+        "label": "Yes",
+        "kind": "end"
+      },
+      {
+        "id": "J",
+        "label": "No",
+        "kind": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "A",
+        "target": "B"
+      },
+      {
+        "source": "A",
+        "target": "C"
+      },
+      {
+        "source": "B",
+        "target": "D"
+      },
+      {
+        "source": "B",
+        "target": "E"
+      },
+      {
+        "source": "C",
+        "target": "F"
+      },
+      {
+        "source": "C",
+        "target": "G"
+      },
+      {
+        "source": "D",
+        "target": "H"
+      },
+      {
+        "source": "G",
+        "target": "H"
+      },
+      {
+        "source": "H",
+        "target": "I"
+      },
+      {
+        "source": "H",
+        "target": "J"
+      }
+    ]
+  },
+  {
+    "diagram_type": "flowchart",
+    "title": "Molecular Design: Three Halogenated NFAs",
+    "description": "Comparison of Qx-PhF, Qx-PhCl, and Qx-PhBr with halogen properties",
+    "nodes": [
+      {
+        "id": "Start",
+        "label": "Shared Structure",
+        "kind": "start"
+      },
+      {
+        "id": "Qx-PhF",
+        "label": "Qx-PhF",
+        "kind": "process"
+      },
+      {
+        "id": "Qx-PhCl",
+        "label": "Qx-PhCl",
+        "kind": "process"
+      },
+      {
+        "id": "Qx-PhBr",
+        "label": "Qx-PhBr",
+        "kind": "process"
+      },
+      {
+        "id": "End",
+        "label": "End",
+        "kind": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "Start",
+        "target": "Qx-PhF",
+        "label": "Fluorine (64 pm, most electronegative)"
+      },
+      {
+        "source": "Start",
+        "target": "Qx-PhCl",
+        "label": "Chlorine (97 pm, medium electronegativity)"
+      },
+      {
+        "source": "Start",
+        "target": "Qx-PhBr",
+        "label": "Bromine (112 pm, least electronegative)"
+      },
+      {
+        "source": "Qx-PhF",
+        "target": "End",
+        "label": "Same conjugated backbone"
+      },
+      {
+        "source": "Qx-PhCl",
+        "target": "End",
+        "label": "Same conjugated backbone"
+      },
+      {
+        "source": "Qx-PhBr",
+        "target": "End",
+        "label": "Same conjugated backbone"
+      }
+    ]
+  },
+  {
+    "diagram_type": "flowchart",
+    "title": "Research Methodology",
+    "description": "Computation-guided design to device testing",
+    "nodes": [
+      {
+        "id": "A",
+        "label": "DFT Computation",
+        "kind": "process"
+      },
+      {
+        "id": "B",
+        "label": "Synthesis",
+        "kind": "process"
+      },
+      {
+        "id": "C",
+        "label": "Optical/Electronic Characterization",
+        "kind": "process"
+      },
+      {
+        "id": "D",
+        "label": "Device Fabrication",
+        "kind": "process"
+      },
+      {
+        "id": "E",
+        "label": "Morphology Analysis",
+        "kind": "process"
+      }
+    ],
+    "edges": [
+      {
+        "source": "A",
+        "target": "B",
+        "label": "Optimize geometry \u2192 ESP/dipole"
+      },
+      {
+        "source": "B",
+        "target": "C",
+        "label": "Synthesis \u2192 Characterization"
+      },
+      {
+        "source": "C",
+        "target": "D",
+        "label": "UV-vis/CV \u2192 Device"
+      },
+      {
+        "source": "D",
+        "target": "E",
+        "label": "J-V/EQE \u2192 Morphology"
+      }
+    ]
+  },
+  {
+    "diagram_type": "flowchart",
+    "title": "Surprising Result: Bromine Wins",
+    "description": "Inverse halogenation trend for central-core modification",
+    "nodes": [
+      {
+        "id": "Start",
+        "label": "Start",
+        "kind": "start"
+      },
+      {
+        "id": "Traditional",
+        "label": "Traditional Expectation",
+        "kind": "process"
+      },
+      {
+        "id": "F",
+        "label": "F Substitution",
+        "kind": "process"
+      },
+      {
+        "id": "Cl",
+        "label": "Cl Substitution",
+        "kind": "process"
+      },
+      {
+        "id": "Br",
+        "label": "Br Substitution",
+        "kind": "process"
+      },
+      {
+        "id": "Actual",
+        "label": "Actual Results",
+        "kind": "process"
+      },
+      {
+        "id": "Qx-PhBr",
+        "label": "Qx-PhBr",
+        "kind": "data"
+      },
+      {
+        "id": "Qx-PhF",
+        "label": "Qx-PhF",
+        "kind": "data"
+      },
+      {
+        "id": "Qx-PhCl",
+        "label": "Qx-PhCl",
+        "kind": "data"
+      },
+      {
+        "id": "Metrics",
+        "label": "Metrics Comparison",
+        "kind": "process"
+      }
+    ],
+    "edges": [
+      {
+        "source": "Start",
+        "target": "Traditional"
+      },
+      {
+        "source": "Traditional",
+        "target": "F"
+      },
+      {
+        "source": "Traditional",
+        "target": "Cl"
+      },
+      {
+        "source": "Traditional",
+        "target": "Br"
+      },
+      {
+        "source": "Actual",
+        "target": "Qx-PhBr"
+      },
+      {
+        "source": "Actual",
+        "target": "Qx-PhF"
+      },
+      {
+        "source": "Actual",
+        "target": "Qx-PhCl"
+      },
+      {
+        "source": "Qx-PhBr",
+        "target": "Metrics"
+      },
+      {
+        "source": "Qx-PhF",
+        "target": "Metrics"
+      },
+      {
+        "source": "Qx-PhCl",
+        "target": "Metrics"
+      }
+    ]
+  },
+  {
+    "diagram_type": "mindmap",
+    "title": "Why Bromine Wins",
+    "description": "Mechanisms behind Qx-PhBr superior performance",
+    "root": {
+      "label": "Qx-PhBr Advantages",
+      "children": [
+        {
+          "label": "Electrostatic Interactions",
+          "children": [
+            {
+              "label": "Larger ESP difference with PM6 donor"
+            },
+            {
+              "label": "Stronger donor-acceptor interaction"
+            }
+          ]
+        },
+        {
+          "label": "Film Morphology",
+          "children": [
+            {
+              "label": "Pronounced nanofibril structure (~27 nm diameter)"
+            },
+            {
+              "label": "Better phase separation"
+            },
+            {
+              "label": "Higher crystallinity (CCL = 106 \u00c5)"
+            }
+          ]
+        },
+        {
+          "label": "Charge Transport",
+          "children": [
+            {
+              "label": "Higher hole mobility (6.51 \u00d7 10\u207b\u2074 cm\u00b2/Vs)"
+            },
+            {
+              "label": "Higher electron mobility (4.10 \u00d7 10\u207b\u2074 cm\u00b2/Vs)"
+            },
+            {
+              "label": "Better balanced \u03bce/\u03bch = 0.63"
+            }
+          ]
+        },
+        {
+          "label": "Reduced Recombination",
+          "children": [
+            {
+              "label": "Longer carrier lifetime (6.52 \u03bcs vs 1.3-1.8 \u03bcs)"
+            },
+            {
+              "label": "Faster charge extraction (0.20 \u03bcs)"
+            },
+            {
+              "label": "Lower trap-assisted recombination (n = 1.18)"
+            }
+          ]
+        },
+        {
+          "label": "Exciton Dynamics",
+          "children": [
+            {
+              "label": "Higher dissociation efficiency (98.1%)"
+            },
+            {
+              "label": "Higher collection efficiency (88.3%)"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "diagram_type": "timeline",
+    "title": "Path to 20% Efficiency",
+    "description": "Progression from binary to ternary solar cells",
+    "events": [
+      {
+        "period": "Binary F",
+        "event": "14.77% PCE"
+      },
+      {
+        "period": "Binary Cl",
+        "event": "13.59% PCE"
+      },
+      {
+        "period": "Binary Br",
+        "event": "17.58% PCE"
+      },
+      {
+        "period": "Ternary Baseline",
+        "event": "19.03% PCE"
+      },
+      {
+        "period": "Ternary Final",
+        "event": "20.14% PCE (Final achievement!)"
+      }
+    ]
+  },
+  {
+    "diagram_type": "flowchart",
+    "title": "Key Scientific Insight",
+    "description": "Central vs end-group halogenation rules and implications",
+    "nodes": [
+      {
+        "id": "Start",
+        "label": "Start",
+        "kind": "start"
+      },
+      {
+        "id": "TraditionalRule",
+        "label": "Traditional Rule (End Groups)",
+        "kind": "process"
+      },
+      {
+        "id": "NewRule",
+        "label": "New Rule (Central Core)",
+        "kind": "process"
+      },
+      {
+        "id": "Implication1",
+        "label": "New Design Strategy",
+        "kind": "data"
+      },
+      {
+        "id": "Implication2",
+        "label": "Bromine Viable",
+        "kind": "data"
+      },
+      {
+        "id": "Implication3",
+        "label": "Optimization Space",
+        "kind": "data"
+      },
+      {
+        "id": "Implication4",
+        "label": "Guides Future Engineering",
+        "kind": "data"
+      }
+    ],
+    "edges": [
+      {
+        "source": "Start",
+        "target": "TraditionalRule",
+        "label": "End Group Halogenation"
+      },
+      {
+        "source": "Start",
+        "target": "NewRule",
+        "label": "Central Core Halogenation"
+      },
+      {
+        "source": "NewRule",
+        "target": "Implication1",
+        "label": "Enables"
+      },
+      {
+        "source": "NewRule",
+        "target": "Implication2",
+        "label": "Enables"
+      },
+      {
+        "source": "NewRule",
+        "target": "Implication3",
+        "label": "Opens"
+      },
+      {
+        "source": "NewRule",
+        "target": "Implication4",
+        "label": "Guides"
+      }
+    ]
+  }
+]
